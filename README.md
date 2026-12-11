@@ -1,5 +1,3 @@
-<img width="1028" height="430" alt="image" src="https://github.com/user-attachments/assets/b427bc11-61b1-4ca8-a7e1-0f5522f4e837" /># College Admission Application Form
-
 ## Project Overview
 
 The College Admission Application Form is a simple and user-friendly web-based application developed using HTML5. It is designed for students applying for admission to SDNB Vaishnav College for Women.
